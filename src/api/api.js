@@ -1,6 +1,6 @@
 const BASE_URL = "http://demo2.z-bit.ee";
 
-let token = null;
+let token = localStorage.getItem("token");
 
 export function setToken(t) {
   token = t;

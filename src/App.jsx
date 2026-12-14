@@ -1,6 +1,6 @@
 import { Routes, Route, Navigate } from "react-router-dom";
 import Login from "./pages/Login";
-import Todo from "./pages/Todo";
+import Todo from "./pages/ToDo";
 import { useContext } from "react";
 import AuthContext from "./context/AuthContext";
 
